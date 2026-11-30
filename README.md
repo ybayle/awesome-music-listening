@@ -119,6 +119,7 @@ You can contribute and suggest links by submitting an Issue or a Pull Request!
 
 ## Visualise the music you are listening to
 
+- [Audio Visualizer Online](https://audiovisualizeronline.com/) - Free client-side browser audio visualizer with real-time Web Audio spectrum, waveform, and local MP4/WebM/PNG/SVG export.
 - [Auralytics](https://github.com/WengYiNing/Auralytics)
 - [Beat Salon](https://github.com/JooeunAhn/beatsalon)
 - [Clubber](https://github.com/wizgrav/clubber)
