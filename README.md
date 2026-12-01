@@ -85,6 +85,7 @@ You can contribute and suggest links by submitting an Issue or a Pull Request!
 - [Radiooooo](http://radiooooo.com/)
 - [Radio Paradise](http://www.radioparadise.com)
 - [Rap World Map](http://rapworldmap.com/)
+- [Rebellions Club](https://www.rebellionsclub.com/)
 - [Red Panal](http://redpanal.org/p/reciclado-de-samples/)
 - [Reverb Nation](https://www.reverbnation.com/)
 - [Smart Sound](http://www.smartsound.com/)
