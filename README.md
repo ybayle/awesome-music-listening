@@ -91,6 +91,7 @@ You can contribute and suggest links by submitting an Issue or a Pull Request!
 - [Song Freedom](https://www.songfreedom.com/home/library)
 - [Sound Click](https://www.soundclick.com/default.cfm?)
 - [Sound Cloud](https://soundcloud.com)
+- [SCloudConverter](https://scloudconverter.com)
 - [SourdOreille](http://sourdoreille.net/)
 - [Spotify](https://www.spotify.com)
 - [Stereo Mood](http://www.stereomood.com)
