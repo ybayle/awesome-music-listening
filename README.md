@@ -127,6 +127,7 @@ You can contribute and suggest links by submitting an Issue or a Pull Request!
 - [Dunya](https://github.com/MTG/dunya-desktop)
 - [Google Big Picture Music](https://research.google.com/bigpicture/music/#)
 - [Morphyre](http://www.morphyre.com/)
+- [Music AI Analyzer](https://musicaianalyzer.com/)
 - [Off The Staff](https://www.c82.net/offthestaff/?id=2)
 - [Phenicx](http://phenicx.com/)
 - [Real-Time Music Visualizations](https://github.com/michaelbrooks/music-visualization)
