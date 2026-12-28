@@ -49,6 +49,7 @@ You can contribute and suggest links by submitting an Issue or a Pull Request!
 - [Generative.fm](https://generative.fm/)
 - [Ici Musique](http://www.icimusique.ca)
 - [Infinite Jukebox from Playlist Machinery](http://infinitejukebox.playlistmachinery.com/?trid=TRAMBJV148C46E6FE7)
+- [isLiberty Radio](https://isliberty.org/en/radio) - Radio stations by country, with rooms for listening together
 - [Jamendo](https://www.jamendo.com/?language=fr)
 - [Joox](http://www.joox.com/#limits)
 - [Jukebox](https://www.jukeboxhq.com)
